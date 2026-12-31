@@ -35,12 +35,12 @@ I build responsive, user-friendly web applications with HTML, CSS, and JavaScrip
 
 ## 🚀 Featured Projects
 
-### 🛒 E-Commerce Shopping Cart
+### 🛒 [E-Commerce Shopping Cart](https://github.com/Aqsa-sohail-dev/e-commerce-shopping-cart)
 An e-commerce shopping cart built with HTML, CSS, and JavaScript, featuring product search, category filtering, and cart management.
 
-**Tech:** HTML · CSS · JavaScript
+**Tech:** HTML · CSS · JavaScript · Local Storage — [Live demo](https://aqsa-sohail-dev.github.io/e-commerce-shopping-cart/)
 
-### 🏥 Clinic Website
+### 🏥 [Sehat Family Clinic Website](https://github.com/Aqsa-sohail-dev/sehat-family-clinic)
 A responsive, mobile-friendly clinic website with services, fees, clinic information, and WhatsApp appointment booking.
 
 **Tech:** HTML · CSS · JavaScript
