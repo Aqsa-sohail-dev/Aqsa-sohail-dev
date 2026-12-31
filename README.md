@@ -62,4 +62,11 @@ I'm actively seeking a **remote, paid Software Engineering internship** at an in
 
 ---
 
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: [linkedin.com/in/aqsa-sohail-536118353](https://www.linkedin.com/in/aqsa-sohail-536118353/)
+- 💻 GitHub: [github.com/Aqsa-sohail-dev](https://github.com/Aqsa-sohail-dev)
+
 ⭐ Thanks for visiting my profile — feel free to explore my repositories!
