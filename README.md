@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm Aqsa Sohail 👋
 
-<!--
-**Aqsa-sohail-dev/Aqsa-sohail-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Software Engineer | Frontend Developer | 5th-Semester Student**
 
-Here are some ideas to get you started:
+I build responsive, user-friendly web applications with HTML, CSS, and JavaScript. I'm currently expanding into full-stack development with React and Python, and I'm looking for a **remote, paid Software Engineering internship** with an international company where I can contribute, learn from experienced engineers, and grow as a developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+**Languages & Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+
+**Currently Learning**
+- React
+- Python
+- Full-Stack Development
+- AI Engineering
+
+**Tools**
+- Git & GitHub
+
+---
+
+## 📚 Currently Learning
+
+- **IBM Full Stack Software Developer** — Coursera *(in progress)*
+- **IBM AI Engineering** — Coursera *(in progress)*
+- React and Python through hands-on projects
+
+---
+
+## 🚀 Featured Projects
+
+### 🛒 E-Commerce Shopping Cart
+An e-commerce shopping cart built with HTML, CSS, and JavaScript, featuring product search, category filtering, and cart management.
+
+**Tech:** HTML · CSS · JavaScript
+
+### 🏥 Clinic Website
+A responsive, mobile-friendly clinic website with services, fees, clinic information, and WhatsApp appointment booking.
+
+**Tech:** HTML · CSS · JavaScript
+
+---
+
+## 🎯 What I'm Looking For
+
+I'm actively seeking a **remote, paid Software Engineering internship** at an international, well-established company. I'm especially interested in frontend and full-stack roles where I can build real products, write clean code, and keep learning modern tools like React and Python.
+
+---
+
+## 🌱 A Little More About Me
+
+- 🎓 5th-semester student
+- 💻 I enjoy turning ideas into clean, working web experiences
+- 📖 Always learning — currently focused on React, Python, full-stack development, and AI
+- 🤝 Open to remote internship opportunities and collaboration
+
+---
+
+⭐ Thanks for visiting my profile — feel free to explore my repositories!
